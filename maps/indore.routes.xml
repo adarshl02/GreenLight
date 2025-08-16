@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-08-15 20:57:41 by Eclipse SUMO duarouter Version 1.24.0
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="indore.net.xml"/>
+        <route-files value="trips.trips.xml"/>
+    </input>
+
+    <output>
+        <output-file value="indore.routes.xml"/>
+    </output>
+
+    <report>
+        <ignore-errors value="true"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vehicle id="veh0" depart="0.00">
+        <route edges="-gneE23 -gneE7 -gneE6 -gneE2 gneE8 -gneE9 gneE10 -gneE11"/>
+    </vehicle>
+    <vehicle id="veh5" depart="5.00">
+        <route edges="gneE24 -gneE25 -gneE13 -gneE12"/>
+    </vehicle>
+    <vehicle id="veh6" depart="6.00">
+        <route edges="-gneE11 -gneE12 -gneE5 -gneE2 -gneE20"/>
+    </vehicle>
+    <vehicle id="veh9" depart="9.00">
+        <route edges="-gneE11 -gneE12 -gneE5 -gneE2 -gneE1 gneE3 gneE4"/>
+    </vehicle>
+    <vehicle id="veh13" depart="13.00">
+        <route edges="-gneE6 -gneE2 -gneE1 -gneE0"/>
+    </vehicle>
+    <vehicle id="veh14" depart="14.00">
+        <route edges="-gneE29 -gneE28 gneE21 gneE22 gneE24"/>
+    </vehicle>
+    <vehicle id="veh15" depart="15.00">
+        <route edges="gneE12 gneE13 gneE25 -gneE24 -gneE22 -gneE7 -gneE6"/>
+    </vehicle>
+    <vehicle id="veh16" depart="16.00">
+        <route edges="-gneE28 gneE21 -gneE7 -gneE6 -gneE4 gneE34 -gneE35"/>
+    </vehicle>
+    <vehicle id="veh17" depart="17.00">
+        <route edges="gneE12 gneE13 gneE25 -gneE24 -gneE22"/>
+    </vehicle>
+    <vehicle id="veh20" depart="20.00">
+        <route edges="gneE13 gneE25 -gneE24 -gneE18 -gneE17 gneE12 gneE11 -gneE10 gneE9"/>
+    </vehicle>
+    <vehicle id="veh25" depart="25.00">
+        <route edges="-gneE8 gneE2 gneE5 gneE17"/>
+    </vehicle>
+    <vehicle id="veh27" depart="27.00">
+        <route edges="-gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE22 gneE24 -gneE25 -gneE13"/>
+    </vehicle>
+    <vehicle id="veh31" depart="31.00">
+        <route edges="-gneE6 gneE5 gneE17 gneE18 -gneE22 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh33" depart="33.00">
+        <route edges="gneE18 gneE24 -gneE25 -gneE13 gneE14"/>
+    </vehicle>
+    <vehicle id="veh34" depart="34.00">
+        <route edges="-gneE34 gneE4 gneE6 gneE7 gneE22 -gneE18 -gneE17 -gneE5"/>
+    </vehicle>
+    <vehicle id="veh39" depart="39.00">
+        <route edges="-gneE5 -gneE2 -gneE1 gneE3 gneE4"/>
+    </vehicle>
+    <vehicle id="veh40" depart="40.00">
+        <route edges="-gneE36 -gneE34 gneE4 -gneE2 gneE8 -gneE9 gneE10"/>
+    </vehicle>
+    <vehicle id="veh42" depart="42.00">
+        <route edges="-gneE12 -gneE5 -gneE4 -gneE3 gneE1"/>
+    </vehicle>
+    <vehicle id="veh43" depart="43.00">
+        <route edges="gneE21 gneE22 -gneE18 -gneE17 -gneE5"/>
+    </vehicle>
+    <vehicle id="veh44" depart="44.00">
+        <route edges="-gneE18 -gneE17 -gneE5 -gneE4 gneE34 -gneE35"/>
+    </vehicle>
+    <vehicle id="veh47" depart="47.00">
+        <route edges="gneE20 gneE2 gneE6 gneE7 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh52" depart="52.00">
+        <route edges="gneE24 -gneE25 -gneE13 -gneE12 -gneE5 gneE6"/>
+    </vehicle>
+    <vehicle id="veh53" depart="53.00">
+        <route edges="gneE21 -gneE7 -gneE6 gneE5 gneE17"/>
+    </vehicle>
+    <vehicle id="veh58" depart="58.00">
+        <route edges="-gneE29 -gneE28 gneE21 gneE22 gneE24"/>
+    </vehicle>
+    <vehicle id="veh59" depart="59.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE18"/>
+    </vehicle>
+    <vehicle id="veh61" depart="61.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh65" depart="65.00">
+        <route edges="-gneE5 gneE6 gneE7 gneE22 -gneE18 -gneE17 gneE12"/>
+    </vehicle>
+    <vehicle id="veh66" depart="66.00">
+        <route edges="-gneE23 gneE22 gneE24 -gneE25 -gneE13 gneE11 -gneE10 gneE9 -gneE8"/>
+    </vehicle>
+    <vehicle id="veh70" depart="70.00">
+        <route edges="-gneE30 -gneE26 -gneE24 -gneE22 gneE23 gneE31 gneE32 gneE33"/>
+    </vehicle>
+    <vehicle id="veh71" depart="71.00">
+        <route edges="-gneE22 -gneE7 -gneE6 -gneE2 gneE8 -gneE9"/>
+    </vehicle>
+    <vehicle id="veh75" depart="75.00">
+        <route edges="gneE38 -gneE14 -gneE12 -gneE5 -gneE4 gneE34 gneE36"/>
+    </vehicle>
+    <vehicle id="veh77" depart="77.00">
+        <route edges="gneE10 -gneE11 -gneE12 -gneE5 gneE6 gneE7 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh82" depart="82.00">
+        <route edges="-gneE2"/>
+    </vehicle>
+    <vehicle id="veh85" depart="85.00">
+        <route edges="-gneE25 -gneE13 gneE11 -gneE10 gneE9 -gneE8 -gneE1 gneE3"/>
+    </vehicle>
+    <vehicle id="veh88" depart="88.00">
+        <route edges="gneE9 -gneE8 gneE2 gneE6 gneE7 gneE22 gneE24"/>
+    </vehicle>
+    <vehicle id="veh91" depart="91.00">
+        <route edges="gneE21 -gneE7 -gneE6 gneE5 gneE17 gneE18"/>
+    </vehicle>
+    <vehicle id="veh95" depart="95.00">
+        <route edges="-gneE18 -gneE17 gneE12"/>
+    </vehicle>
+    <vehicle id="veh96" depart="96.00">
+        <route edges="-gneE10 gneE9 -gneE8 gneE2 gneE6 gneE7"/>
+    </vehicle>
+    <vehicle id="veh101" depart="101.00">
+        <route edges="-gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE22 gneE24 -gneE25 -gneE13 -gneE12"/>
+    </vehicle>
+    <vehicle id="veh102" depart="102.00">
+        <route edges="gneE11 -gneE10 gneE9 -gneE19"/>
+    </vehicle>
+    <vehicle id="veh104" depart="104.00">
+        <route edges="-gneE6 gneE5 gneE17 gneE18 -gneE22 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh106" depart="106.00">
+        <route edges="-gneE25 -gneE13 gneE11 -gneE10 gneE9 -gneE8 gneE2 gneE5"/>
+    </vehicle>
+    <vehicle id="veh107" depart="107.00">
+        <route edges="gneE5 gneE12 gneE11 -gneE10 gneE9 -gneE8 -gneE1 gneE3"/>
+    </vehicle>
+    <vehicle id="veh110" depart="110.00">
+        <route edges="-gneE21"/>
+    </vehicle>
+    <vehicle id="veh111" depart="111.00">
+        <route edges="gneE25 -gneE24 -gneE18 -gneE17 gneE12 gneE14"/>
+    </vehicle>
+    <vehicle id="veh112" depart="112.00">
+        <route edges="gneE24 -gneE25 -gneE13 -gneE12 -gneE5 gneE6 gneE7 gneE22"/>
+    </vehicle>
+    <vehicle id="veh115" depart="115.00">
+        <route edges="gneE21 gneE22 -gneE18 -gneE17 gneE12"/>
+    </vehicle>
+    <vehicle id="veh117" depart="117.00">
+        <route edges="-gneE32"/>
+    </vehicle>
+    <vehicle id="veh119" depart="119.00">
+        <route edges="-gneE26 -gneE25 -gneE13 -gneE12 gneE17 gneE18 gneE24"/>
+    </vehicle>
+    <vehicle id="veh120" depart="120.00">
+        <route edges="-gneE31 -gneE23 -gneE7 -gneE6"/>
+    </vehicle>
+    <vehicle id="veh125" depart="125.00">
+        <route edges="-gneE1 gneE3 gneE4 -gneE2 -gneE20"/>
+    </vehicle>
+    <vehicle id="veh127" depart="127.00">
+        <route edges="gneE22 -gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh129" depart="129.00">
+        <route edges="gneE21 gneE22 -gneE18 -gneE17"/>
+    </vehicle>
+    <vehicle id="veh133" depart="133.00">
+        <route edges="-gneE7 -gneE6 gneE5 gneE17 gneE18 gneE24"/>
+    </vehicle>
+    <vehicle id="veh134" depart="134.00">
+        <route edges="gneE4 gneE6 gneE7 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh136" depart="136.00">
+        <route edges="-gneE8 gneE2 -gneE4 gneE34 -gneE35"/>
+    </vehicle>
+    <vehicle id="veh137" depart="137.00">
+        <route edges="-gneE17 -gneE5 gneE6"/>
+    </vehicle>
+    <vehicle id="veh138" depart="138.00">
+        <route edges="gneE38 -gneE14 gneE13 gneE25 -gneE24 -gneE18 -gneE17"/>
+    </vehicle>
+    <vehicle id="veh139" depart="139.00">
+        <route edges="gneE1 gneE2 gneE6 gneE7 gneE22 -gneE18 -gneE17"/>
+    </vehicle>
+    <vehicle id="veh140" depart="140.00">
+        <route edges="-gneE14 -gneE12 -gneE5 gneE6"/>
+    </vehicle>
+    <vehicle id="veh143" depart="143.00">
+        <route edges="-gneE17 -gneE5 -gneE4 gneE34"/>
+    </vehicle>
+    <vehicle id="veh145" depart="145.00">
+        <route edges="-gneE18 -gneE17 -gneE5 -gneE2 gneE8"/>
+    </vehicle>
+    <vehicle id="veh146" depart="146.00">
+        <route edges="-gneE18 -gneE17 gneE12 gneE14 -gneE38"/>
+    </vehicle>
+    <vehicle id="veh147" depart="147.00">
+        <route edges="gneE21 gneE22 -gneE18 -gneE17 gneE12 gneE13 gneE25 -gneE24"/>
+    </vehicle>
+    <vehicle id="veh149" depart="149.00">
+        <route edges="gneE6 gneE7 gneE22 -gneE18 -gneE17 -gneE5 -gneE2 gneE8"/>
+    </vehicle>
+    <vehicle id="veh150" depart="150.00">
+        <route edges="-gneE13 -gneE12 -gneE5 -gneE2"/>
+    </vehicle>
+    <vehicle id="veh154" depart="154.00">
+        <route edges="-gneE34 -gneE3 gneE1"/>
+    </vehicle>
+    <vehicle id="veh156" depart="156.00">
+        <route edges="gneE20 gneE2 gneE6 gneE7 gneE22 gneE24 -gneE25"/>
+    </vehicle>
+    <vehicle id="veh157" depart="157.00">
+        <route edges="-gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh158" depart="158.00">
+        <route edges="gneE1 gneE8 -gneE19"/>
+    </vehicle>
+    <vehicle id="veh159" depart="159.00">
+        <route edges="-gneE1 gneE3 gneE4 gneE6 gneE7 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh164" depart="164.00">
+        <route edges="gneE13 gneE25 -gneE24 -gneE18"/>
+    </vehicle>
+    <vehicle id="veh168" depart="168.00">
+        <route edges="-gneE9 gneE10 -gneE11 -gneE12 -gneE5 -gneE4 gneE34 gneE36"/>
+    </vehicle>
+    <vehicle id="veh170" depart="170.00">
+        <route edges="-gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22"/>
+    </vehicle>
+    <vehicle id="veh172" depart="172.00">
+        <route edges="-gneE23 -gneE7 -gneE6 gneE5 gneE17 gneE18 -gneE22"/>
+    </vehicle>
+    <vehicle id="veh174" depart="174.00">
+        <route edges="-gneE5 gneE6 gneE7 gneE22 gneE24 -gneE25 -gneE13 -gneE12 gneE17 gneE18 -gneE22 -gneE7"/>
+    </vehicle>
+    <vehicle id="veh179" depart="179.00">
+        <route edges="-gneE14 -gneE12 -gneE5 -gneE2 -gneE20"/>
+    </vehicle>
+    <vehicle id="veh180" depart="180.00">
+        <route edges="gneE24 -gneE25 -gneE13 -gneE12 gneE17 gneE18 -gneE22 -gneE7 -gneE6"/>
+    </vehicle>
+    <vehicle id="veh181" depart="181.00">
+        <route edges="-gneE13 gneE11 -gneE10 gneE9 -gneE8 -gneE1 -gneE0"/>
+    </vehicle>
+    <vehicle id="veh182" depart="182.00">
+        <route edges="gneE11 -gneE10 gneE9 -gneE8 gneE2 gneE6 gneE7 gneE22 gneE24 -gneE25"/>
+    </vehicle>
+    <vehicle id="veh185" depart="185.00">
+        <route edges="gneE24 -gneE25 -gneE13 gneE11 -gneE10 gneE9 -gneE8 -gneE1 gneE3 gneE4"/>
+    </vehicle>
+    <vehicle id="veh188" depart="188.00">
+        <route edges="gneE38 -gneE14 -gneE12"/>
+    </vehicle>
+    <vehicle id="veh189" depart="189.00">
+        <route edges="gneE18 gneE24 -gneE25 -gneE13 -gneE12 -gneE5 gneE6"/>
+    </vehicle>
+    <vehicle id="veh191" depart="191.00">
+        <route edges="gneE25 -gneE24 -gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE22 gneE24 -gneE25"/>
+    </vehicle>
+    <vehicle id="veh193" depart="193.00">
+        <route edges="gneE17 gneE18 gneE24 -gneE25 -gneE13"/>
+    </vehicle>
+    <vehicle id="veh199" depart="199.00">
+        <route edges="-gneE30 -gneE26 -gneE25 -gneE13 -gneE12 -gneE5 gneE6 gneE7 gneE22"/>
+    </vehicle>
+    <vehicle id="veh201" depart="201.00">
+        <route edges="gneE11 -gneE10 gneE9 -gneE8 gneE2 gneE6 gneE7 gneE22"/>
+    </vehicle>
+    <vehicle id="veh203" depart="203.00">
+        <route edges="-gneE29 -gneE28 gneE21 -gneE7 -gneE6 gneE5 gneE17 gneE18 -gneE22"/>
+    </vehicle>
+    <vehicle id="veh204" depart="204.00">
+        <route edges="gneE19 -gneE9 gneE10 -gneE11 -gneE12"/>
+    </vehicle>
+    <vehicle id="veh206" depart="206.00">
+        <route edges="-gneE33 -gneE32 -gneE31 -gneE23 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh210" depart="210.00">
+        <route edges="gneE21 gneE22 gneE24 -gneE25 -gneE13 gneE11"/>
+    </vehicle>
+    <vehicle id="veh211" depart="211.00">
+        <route edges="-gneE6 gneE5 gneE12 gneE13 gneE25 -gneE24 -gneE18"/>
+    </vehicle>
+    <vehicle id="veh212" depart="212.00">
+        <route edges="-gneE6 gneE5 gneE12 gneE13"/>
+    </vehicle>
+    <vehicle id="veh218" depart="218.00">
+        <route edges="-gneE12 gneE17 gneE18 -gneE22"/>
+    </vehicle>
+    <vehicle id="veh219" depart="219.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25"/>
+    </vehicle>
+    <vehicle id="veh220" depart="220.00">
+        <route edges="gneE13 gneE25 -gneE24 -gneE22 -gneE7 -gneE6 -gneE4 -gneE3 gneE1"/>
+    </vehicle>
+    <vehicle id="veh221" depart="221.00">
+        <route edges="gneE25 -gneE24 -gneE18 -gneE17 gneE12 gneE11 -gneE10 gneE9"/>
+    </vehicle>
+    <vehicle id="veh223" depart="223.00">
+        <route edges="gneE2 gneE5"/>
+    </vehicle>
+    <vehicle id="veh224" depart="224.00">
+        <route edges="-gneE32 -gneE31 -gneE23 -gneE7 -gneE6 -gneE4"/>
+    </vehicle>
+    <vehicle id="veh225" depart="225.00">
+        <route edges="-gneE13 gneE11 -gneE10 gneE9 -gneE8 gneE2 gneE5 gneE12 gneE13 gneE25"/>
+    </vehicle>
+    <vehicle id="veh228" depart="228.00">
+        <route edges="gneE17 gneE18 -gneE22 -gneE7 -gneE6 gneE5 gneE12 gneE13 gneE25"/>
+    </vehicle>
+    <vehicle id="veh229" depart="229.00">
+        <route edges="-gneE18 -gneE17 gneE12 gneE11"/>
+    </vehicle>
+    <vehicle id="veh230" depart="230.00">
+        <route edges="gneE1 gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24"/>
+    </vehicle>
+    <vehicle id="veh231" depart="231.00">
+        <route edges="-gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 gneE23 gneE31 gneE32 gneE33"/>
+    </vehicle>
+    <vehicle id="veh232" depart="232.00">
+        <route edges="gneE0 gneE1 gneE2 gneE6 gneE7 gneE22"/>
+    </vehicle>
+    <vehicle id="veh240" depart="240.00">
+        <route edges="-gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE7"/>
+    </vehicle>
+    <vehicle id="veh241" depart="241.00">
+        <route edges="-gneE34 gneE4 gneE5 gneE12 gneE13 gneE25"/>
+    </vehicle>
+    <vehicle id="veh242" depart="242.00">
+        <route edges="gneE6 gneE7 gneE22 gneE24 -gneE25 -gneE13 gneE11 -gneE10 gneE9"/>
+    </vehicle>
+    <vehicle id="veh243" depart="243.00">
+        <route edges="gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh244" depart="244.00">
+        <route edges="gneE26"/>
+    </vehicle>
+    <vehicle id="veh246" depart="246.00">
+        <route edges="gneE3 gneE4 gneE6 gneE7 gneE22 -gneE18 -gneE17 -gneE5 -gneE4 -gneE3"/>
+    </vehicle>
+    <vehicle id="veh247" depart="247.00">
+        <route edges="-gneE2 gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE7"/>
+    </vehicle>
+    <vehicle id="veh252" depart="252.00">
+        <route edges="-gneE11 -gneE12 gneE17 gneE18 gneE24 -gneE25 -gneE13"/>
+    </vehicle>
+    <vehicle id="veh256" depart="256.00">
+        <route edges="-gneE32 -gneE31 -gneE23 -gneE7 -gneE6 -gneE4 -gneE3 gneE1 gneE2"/>
+    </vehicle>
+    <vehicle id="veh264" depart="264.00">
+        <route edges="-gneE24 -gneE22 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh265" depart="265.00">
+        <route edges="-gneE26 -gneE24 -gneE22 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh267" depart="267.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 -gneE12 -gneE5 -gneE4 -gneE3 gneE1"/>
+    </vehicle>
+    <vehicle id="veh271" depart="271.00">
+        <route edges="gneE3 gneE4 gneE5 gneE12 gneE13 gneE25 gneE27"/>
+    </vehicle>
+    <vehicle id="veh272" depart="272.00">
+        <route edges="-gneE40 -gneE39"/>
+    </vehicle>
+    <vehicle id="veh275" depart="275.00">
+        <route edges="-gneE6 gneE5 gneE12 gneE13 gneE25 gneE26"/>
+    </vehicle>
+    <vehicle id="veh278" depart="278.00">
+        <route edges="gneE11 -gneE10 gneE9 -gneE8 gneE2 -gneE4 -gneE3 gneE1"/>
+    </vehicle>
+    <vehicle id="veh279" depart="279.00">
+        <route edges="gneE38 -gneE14 -gneE12 -gneE5 -gneE2"/>
+    </vehicle>
+    <vehicle id="veh282" depart="282.00">
+        <route edges="-gneE28 gneE21 -gneE7 -gneE6 -gneE4 gneE34 -gneE35"/>
+    </vehicle>
+    <vehicle id="veh283" depart="283.00">
+        <route edges="-gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE23"/>
+    </vehicle>
+    <vehicle id="veh284" depart="284.00">
+        <route edges="gneE22 gneE24 -gneE25 -gneE13 gneE11"/>
+    </vehicle>
+    <vehicle id="veh285" depart="285.00">
+        <route edges="gneE38 -gneE14 -gneE12 -gneE5 gneE6 gneE7 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh287" depart="287.00">
+        <route edges="-gneE34 gneE4 gneE6 gneE7 gneE23"/>
+    </vehicle>
+    <vehicle id="veh288" depart="288.00">
+        <route edges="gneE2 gneE6"/>
+    </vehicle>
+    <vehicle id="veh289" depart="289.00">
+        <route edges="-gneE10 gneE9 -gneE8 gneE2 gneE5"/>
+    </vehicle>
+    <vehicle id="veh290" depart="290.00">
+        <route edges="gneE19 -gneE9 gneE10 -gneE11 gneE13 gneE25 gneE26 gneE30"/>
+    </vehicle>
+    <vehicle id="veh292" depart="292.00">
+        <route edges="-gneE9 gneE10 -gneE11 -gneE12 -gneE5 -gneE4 -gneE3 gneE1 gneE2"/>
+    </vehicle>
+    <vehicle id="veh294" depart="294.00">
+        <route edges="gneE38 -gneE14 gneE11 -gneE10 gneE9"/>
+    </vehicle>
+    <vehicle id="veh295" depart="295.00">
+        <route edges="-gneE36 -gneE34 gneE4 gneE6 gneE7 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh296" depart="296.00">
+        <route edges="-gneE36 -gneE34 gneE4 gneE6 gneE7 gneE22 -gneE18 -gneE17 -gneE5"/>
+    </vehicle>
+    <vehicle id="veh297" depart="297.00">
+        <route edges="gneE25 -gneE24 -gneE22 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh298" depart="298.00">
+        <route edges="-gneE11 -gneE12 -gneE5 -gneE4 -gneE3 gneE1 gneE2"/>
+    </vehicle>
+    <vehicle id="veh300" depart="300.00">
+        <route edges="-gneE3 gneE1 gneE2 gneE6 gneE7 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh304" depart="304.00">
+        <route edges="-gneE11 -gneE12 -gneE5 -gneE2"/>
+    </vehicle>
+    <vehicle id="veh308" depart="308.00">
+        <route edges="gneE19 -gneE9 gneE10"/>
+    </vehicle>
+    <vehicle id="veh310" depart="310.00">
+        <route edges="gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE18 -gneE17 gneE12"/>
+    </vehicle>
+    <vehicle id="veh311" depart="311.00">
+        <route edges="gneE19 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE7 -gneE6"/>
+    </vehicle>
+    <vehicle id="veh313" depart="313.00">
+        <route edges="-gneE2 -gneE1 gneE3"/>
+    </vehicle>
+    <vehicle id="veh315" depart="315.00">
+        <route edges="-gneE14 gneE13"/>
+    </vehicle>
+    <vehicle id="veh316" depart="316.00">
+        <route edges="-gneE36 -gneE34 gneE4 gneE6 gneE7 gneE22 -gneE18"/>
+    </vehicle>
+    <vehicle id="veh317" depart="317.00">
+        <route edges="-gneE13 -gneE12 -gneE5 -gneE2 gneE8 -gneE9 gneE10 -gneE11"/>
+    </vehicle>
+    <vehicle id="veh324" depart="324.00">
+        <route edges="gneE18 -gneE22 -gneE7 -gneE6 -gneE4 -gneE3"/>
+    </vehicle>
+    <vehicle id="veh325" depart="325.00">
+        <route edges="gneE9"/>
+    </vehicle>
+    <vehicle id="veh327" depart="327.00">
+        <route edges="gneE0 gneE3 gneE4 gneE5 gneE17 gneE18 -gneE22"/>
+    </vehicle>
+    <vehicle id="veh328" depart="328.00">
+        <route edges="gneE6 gneE7 gneE22 -gneE18 -gneE17 -gneE5 -gneE2 gneE8 -gneE9 gneE10 -gneE11"/>
+    </vehicle>
+    <vehicle id="veh329" depart="329.00">
+        <route edges="gneE0 gneE3 gneE4 gneE5"/>
+    </vehicle>
+    <vehicle id="veh331" depart="331.00">
+        <route edges="-gneE33 -gneE32 -gneE31 -gneE23 -gneE7 -gneE6 -gneE2 gneE8 -gneE19"/>
+    </vehicle>
+    <vehicle id="veh333" depart="333.00">
+        <route edges="-gneE22 -gneE7 -gneE6 -gneE2 gneE8 -gneE9"/>
+    </vehicle>
+    <vehicle id="veh334" depart="334.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24"/>
+    </vehicle>
+    <vehicle id="veh337" depart="337.00">
+        <route edges="gneE24 -gneE25 -gneE13 -gneE12 gneE17 gneE18"/>
+    </vehicle>
+    <vehicle id="veh338" depart="338.00">
+        <route edges="-gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE23 gneE31 gneE32 gneE33"/>
+    </vehicle>
+    <vehicle id="veh339" depart="339.00">
+        <route edges="gneE12 gneE11 -gneE10 gneE9 -gneE8 -gneE1"/>
+    </vehicle>
+    <vehicle id="veh340" depart="340.00">
+        <route edges="gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh341" depart="341.00">
+        <route edges="-gneE22 -gneE7 -gneE6 gneE5 gneE12 gneE13 gneE25"/>
+    </vehicle>
+    <vehicle id="veh342" depart="342.00">
+        <route edges="gneE17 gneE18 -gneE22 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh343" depart="343.00">
+        <route edges="-gneE28 gneE21 -gneE7 -gneE6 gneE5 gneE12 gneE13 gneE25"/>
+    </vehicle>
+    <vehicle id="veh347" depart="347.00">
+        <route edges="gneE25 -gneE24 -gneE18 -gneE17 -gneE5 gneE6 gneE7"/>
+    </vehicle>
+    <vehicle id="veh348" depart="348.00">
+        <route edges="-gneE5 -gneE2 gneE8 -gneE9 gneE10"/>
+    </vehicle>
+    <vehicle id="veh350" depart="350.00">
+        <route edges="-gneE6 gneE5 gneE12 gneE13 gneE25 gneE27"/>
+    </vehicle>
+    <vehicle id="veh353" depart="353.00">
+        <route edges="gneE12 gneE13 gneE25 -gneE24 -gneE22 -gneE7 -gneE6 -gneE2 gneE8 -gneE9 gneE10 -gneE11"/>
+    </vehicle>
+    <vehicle id="veh355" depart="355.00">
+        <route edges="-gneE31 -gneE23 gneE22 -gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh358" depart="358.00">
+        <route edges="-gneE6 -gneE2 gneE8"/>
+    </vehicle>
+    <vehicle id="veh359" depart="359.00">
+        <route edges="-gneE6 -gneE2 -gneE1 gneE3 gneE4"/>
+    </vehicle>
+    <vehicle id="veh361" depart="361.00">
+        <route edges="-gneE32 -gneE31 -gneE23 -gneE7 -gneE6 -gneE2"/>
+    </vehicle>
+    <vehicle id="veh366" depart="366.00">
+        <route edges="-gneE10 gneE9 -gneE8 -gneE20"/>
+    </vehicle>
+    <vehicle id="veh369" depart="369.00">
+        <route edges="gneE0 gneE1 gneE2 gneE6"/>
+    </vehicle>
+    <vehicle id="veh370" depart="370.00">
+        <route edges="gneE18 -gneE22 -gneE7 -gneE6 -gneE2 -gneE1 gneE3"/>
+    </vehicle>
+    <vehicle id="veh372" depart="372.00">
+        <route edges="gneE13 gneE25 -gneE24 -gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE22 gneE24"/>
+    </vehicle>
+    <vehicle id="veh378" depart="378.00">
+        <route edges="gneE1 gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24"/>
+    </vehicle>
+    <vehicle id="veh380" depart="380.00">
+        <route edges="-gneE32 -gneE31 -gneE23 -gneE7 -gneE6 -gneE4 gneE34 -gneE35"/>
+    </vehicle>
+    <vehicle id="veh382" depart="382.00">
+        <route edges="gneE7 gneE22 -gneE18 -gneE17 -gneE5 -gneE4 gneE34 gneE36"/>
+    </vehicle>
+    <vehicle id="veh383" depart="383.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 gneE13 gneE25 -gneE24 -gneE22 -gneE7"/>
+    </vehicle>
+    <vehicle id="veh387" depart="387.00">
+        <route edges="-gneE9 gneE10 -gneE11 -gneE12 -gneE5 -gneE2 -gneE1"/>
+    </vehicle>
+    <vehicle id="veh389" depart="389.00">
+        <route edges="-gneE6 gneE5 gneE17 gneE18 gneE24 -gneE25 -gneE13"/>
+    </vehicle>
+    <vehicle id="veh391" depart="391.00">
+        <route edges="-gneE8 gneE2 gneE6 gneE7 gneE22 gneE24 -gneE25"/>
+    </vehicle>
+    <vehicle id="veh393" depart="393.00">
+        <route edges="-gneE1 gneE3 gneE4 gneE5"/>
+    </vehicle>
+    <vehicle id="veh394" depart="394.00">
+        <route edges="-gneE7 -gneE6 -gneE2 -gneE1 gneE3"/>
+    </vehicle>
+    <vehicle id="veh397" depart="397.00">
+        <route edges="-gneE14 -gneE12 -gneE5 -gneE4"/>
+    </vehicle>
+    <vehicle id="veh402" depart="402.00">
+        <route edges="-gneE28"/>
+    </vehicle>
+    <vehicle id="veh405" depart="405.00">
+        <route edges="-gneE24 -gneE22 -gneE7 -gneE6 -gneE2 -gneE1 gneE3 gneE4"/>
+    </vehicle>
+    <vehicle id="veh410" depart="410.00">
+        <route edges="-gneE9 gneE10 -gneE11 -gneE12 -gneE5 gneE6 gneE7"/>
+    </vehicle>
+    <vehicle id="veh418" depart="418.00">
+        <route edges="-gneE29 -gneE28 gneE21 -gneE7 -gneE6 -gneE2 -gneE1 -gneE0"/>
+    </vehicle>
+    <vehicle id="veh419" depart="419.00">
+        <route edges="gneE22 gneE24 gneE27"/>
+    </vehicle>
+    <vehicle id="veh420" depart="420.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 -gneE12 -gneE5 -gneE2 -gneE1 gneE3"/>
+    </vehicle>
+    <vehicle id="veh421" depart="421.00">
+        <route edges="-gneE8 gneE2 gneE6 gneE7 gneE22 gneE24 -gneE25 -gneE13 -gneE12"/>
+    </vehicle>
+    <vehicle id="veh423" depart="423.00">
+        <route edges="-gneE7 -gneE6 gneE5 gneE17 gneE18 -gneE22 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh426" depart="426.00">
+        <route edges="-gneE33 -gneE32 -gneE31 -gneE23 gneE22 gneE24"/>
+    </vehicle>
+    <vehicle id="veh433" depart="433.00">
+        <route edges="-gneE7 -gneE6 gneE5 gneE12 gneE13 gneE25 gneE26"/>
+    </vehicle>
+    <vehicle id="veh434" depart="434.00">
+        <route edges="-gneE24 -gneE22 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh436" depart="436.00">
+        <route edges="-gneE5 gneE6 gneE7 gneE23 gneE31 gneE32 gneE33"/>
+    </vehicle>
+    <vehicle id="veh437" depart="437.00">
+        <route edges="gneE38 -gneE14 -gneE12 -gneE5 gneE6 gneE7 gneE23 gneE31 gneE32"/>
+    </vehicle>
+    <vehicle id="veh439" depart="439.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 -gneE12 gneE17 gneE18 gneE24 -gneE25 -gneE13"/>
+    </vehicle>
+    <vehicle id="veh440" depart="440.00">
+        <route edges="gneE25 -gneE24 -gneE22 -gneE7 -gneE6 -gneE2 gneE8 -gneE9 gneE10"/>
+    </vehicle>
+    <vehicle id="veh441" depart="441.00">
+        <route edges="gneE9 -gneE8 gneE2 -gneE4"/>
+    </vehicle>
+    <vehicle id="veh442" depart="442.00">
+        <route edges="-gneE11 -gneE12 -gneE5 -gneE2 -gneE20"/>
+    </vehicle>
+    <vehicle id="veh444" depart="444.00">
+        <route edges="gneE7 gneE22 gneE24 -gneE25 -gneE13 gneE11 -gneE10"/>
+    </vehicle>
+    <vehicle id="veh445" depart="445.00">
+        <route edges="-gneE5 -gneE2 -gneE1 gneE3 gneE4 gneE5"/>
+    </vehicle>
+    <vehicle id="veh449" depart="449.00">
+        <route edges="-gneE31 -gneE23 gneE22 -gneE18 -gneE17 -gneE5 gneE6"/>
+    </vehicle>
+    <vehicle id="veh450" depart="450.00">
+        <route edges="gneE25 -gneE24 -gneE22 gneE23 gneE31"/>
+    </vehicle>
+    <vehicle id="veh452" depart="452.00">
+        <route edges="gneE13 gneE25 -gneE24 -gneE18 -gneE17 -gneE5 gneE6 gneE7 gneE22"/>
+    </vehicle>
+    <vehicle id="veh453" depart="453.00">
+        <route edges="gneE11 -gneE10 gneE9 -gneE8 -gneE1 gneE3 gneE4 -gneE2 gneE8 -gneE9 gneE10"/>
+    </vehicle>
+    <vehicle id="veh455" depart="455.00">
+        <route edges="gneE11 -gneE10 gneE9 -gneE8 gneE2 gneE6 gneE7 gneE22"/>
+    </vehicle>
+    <vehicle id="veh458" depart="458.00">
+        <route edges="-gneE12 -gneE5 gneE6 gneE7 -gneE21 gneE28"/>
+    </vehicle>
+    <vehicle id="veh460" depart="460.00">
+        <route edges="-gneE4 -gneE3 gneE1 gneE8 -gneE9 gneE10"/>
+    </vehicle>
+    <vehicle id="veh463" depart="463.00">
+        <route edges="gneE38 -gneE14 -gneE12 -gneE5 gneE6 gneE7 -gneE21 gneE28 gneE29"/>
+    </vehicle>
+    <vehicle id="veh466" depart="466.00">
+        <route edges="gneE17 gneE18 -gneE22 gneE23 gneE31 gneE32"/>
+    </vehicle>
+    <vehicle id="veh468" depart="468.00">
+        <route edges="-gneE34 gneE4 gneE6 gneE7 gneE22 -gneE18 -gneE17 -gneE5"/>
+    </vehicle>
+    <vehicle id="veh470" depart="470.00">
+        <route edges="-gneE7 -gneE6 gneE5 gneE12 gneE13 gneE25 gneE26"/>
+    </vehicle>
+    <vehicle id="veh472" depart="472.00">
+        <route edges="-gneE11 -gneE12 gneE17 gneE18 gneE24 -gneE25 -gneE13 gneE11 -gneE10 gneE9"/>
+    </vehicle>
+    <vehicle id="veh476" depart="476.00">
+        <route edges="gneE22 -gneE18 -gneE17 -gneE5 -gneE2 -gneE20"/>
+    </vehicle>
+    <vehicle id="veh479" depart="479.00">
+        <route edges="-gneE28 gneE21 gneE23 gneE31 gneE32"/>
+    </vehicle>
+    <vehicle id="veh480" depart="480.00">
+        <route edges="-gneE8 gneE2 -gneE4 gneE34"/>
+    </vehicle>
+    <vehicle id="veh481" depart="481.00">
+        <route edges="-gneE5 gneE6 gneE7 gneE23"/>
+    </vehicle>
+    <vehicle id="veh486" depart="486.00">
+        <route edges="gneE8 -gneE9 gneE10 -gneE11 -gneE12 -gneE5 -gneE4 gneE34"/>
+    </vehicle>
+    <vehicle id="veh487" depart="487.00">
+        <route edges="-gneE26 -gneE24 -gneE18"/>
+    </vehicle>
+    <vehicle id="veh488" depart="488.00">
+        <route edges="-gneE6 gneE5 gneE17 gneE18 -gneE22 gneE23"/>
+    </vehicle>
+    <vehicle id="veh489" depart="489.00">
+        <route edges="gneE12 gneE13 gneE25 -gneE24 -gneE22 gneE23 gneE31 gneE32 gneE33"/>
+    </vehicle>
+    <vehicle id="veh490" depart="490.00">
+        <route edges="-gneE5 -gneE4 -gneE3 -gneE0"/>
+    </vehicle>
+    <vehicle id="veh491" depart="491.00">
+        <route edges="-gneE7 -gneE6 -gneE2 gneE8 -gneE9"/>
+    </vehicle>
+    <vehicle id="veh492" depart="492.00">
+        <route edges="gneE7 gneE22 -gneE18 -gneE17 -gneE5 gneE6"/>
+    </vehicle>
+    <vehicle id="veh499" depart="499.00">
+        <route edges="-gneE32 -gneE31 -gneE23 -gneE7 -gneE6 gneE5 gneE12 gneE14 -gneE38"/>
+    </vehicle>
+</routes>
